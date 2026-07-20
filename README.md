@@ -1,1 +1,1 @@
-chagne was made
+change was made
